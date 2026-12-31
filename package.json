@@ -16,21 +16,21 @@
     "node": ">= 24.14.0"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^10.0.0",
+    "@antfu/eslint-config": "^11.0.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "26.6.11",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
-    "aws-cdk": "2.1149.0",
-    "eslint": "^10.16.0",
+    "@types/node": "26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "aws-cdk": "2.1153.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-import": "^2.32.0",
     "jest": "^30.5.2",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "~5.9.3"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.278.0",
+    "aws-cdk-lib": "2.280.1",
     "constructs": "^10.8.1",
     "source-map-support": "^0.5.21"
   },
